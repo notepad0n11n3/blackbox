@@ -65,6 +65,8 @@
 	 :: tmux paste-buffer -b buffer5  "imprime el contenido del buffer 5"
 	 :: tmux -L default paste-buffer -b buffer5  
 
+	::: tmux delete-buffer -b buffer5
+
 		## Atajo de teclado para bufferX
 
 					::: tmux bind-key -n M-] paste-buffer -b buffer5				"atajo de teclado 'Alt-]' para ingresar el buffer5 por stdin....<3 <3 <3"
