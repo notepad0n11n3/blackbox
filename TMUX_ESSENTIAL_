@@ -73,4 +73,11 @@
 
 					tmux::  bind-key -n M-] paste-buffer -b buffer5				"atajo de teclado 'Alt-]' para ingresar el buffer5 por stdin....<3 <3 <3"
 
+			# bash .........<3 <3 <3 <3 <3 <3 <3 <3 <3 ..............<3 <3 <3 <3 <3 
+				::: read -s mango
+
+				 :: printf '%s' $mango | tmux load-buffer -b buffer69 -
+
+				 :: unset mango
+
 
