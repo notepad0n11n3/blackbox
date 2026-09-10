@@ -35,6 +35,9 @@
 ### BUFFERS buffers buffer
 
 	::: tmux set-buffer "$(pwd)"
+	::: tmux set-buffer -b custom_name 'data_buffer'
+	::: tmux set-buffer -b buffer5 'data_buffer'
+
 	::: pwd | tr -d '\n' | tmux load-buffer -									( ' tmux load-buffer - '	LIKE  ' vim - '  ....<3 <3 <3 <3 <3 )
 
 	::: printf %s "$(pwd)" | tmux load-buffer -						"pwd sin salto de linea \n "
@@ -44,8 +47,9 @@
 
 			@ ]					"tmux pega el ultimo elemento de la lista de buffers...<3 <3 <3"
 
-	 :: tmux paste-buffer								"pega el buffer activo/ultimo buffer ingresado"
-	 :: tmux paste-buffer -b buffer5		"pega el contenido del buffer 5...<3 <3 <3"
+	 :: tmux paste-buffer								  "pega el buffer activo/ultimo buffer ingresado"
+	 :: tmux paste-buffer -b buffer5		  "pega el contenido del buffer 5...<3 <3 <3"
+	 :: tmux paste-buffer -b custom_name  "pega el contenido del buffer custom_name ...<3 <3 <3"
 
 
 	::: tmux list-buffers				====				::: tmux lsb
@@ -77,9 +81,50 @@
 				::: read -s mango
 
 				 :: printf '%s' $mango | tmux load-buffer -b buffer5 -
+				 :: printf '%s' $mango | tmux load-buffer -b custom_name -
 
 				 :: unset mango
 
 				  tmux: delete-buffer -b buffer5
+
+		### Guardar archivos completos ....<3 <3 <3 
+
+			::: tmux load-buffer -b test_hosts /etc/hosts
+			 tmux:  paste-buffer -b test_hosts
+
+			::: echo '192.168.1.100' | tr -d '\n' | tmux load-buffer -b ip -
+
+			 :: tmux paste-buffer -b ip						,  tmux:: paste-buffer -b ip
+
+		### Extras
+
+		 ## save buffer
+
+				::: tmux save-buffer -b ip ip.txt
+
+		 ## compartir buffers entre diferentes serverTmux  default/defaults .... <3 <3 <3 <3
+
+			 ::: tmux -L defaults show-buffer -b bufferName_origin | tmux -L default load-buffer -b bufferName_targed -
+
+			 ::: tmux -L server1 show-buffer -b buffer42 | ssh user@host 'tmux -L server2 load-buffer -b buffer42 -'
+
+
+			 ::: tmux load-buffer -b nmap scan.txt
+
+			 ::: tmux load-buffer -b passwd /etc/passwd
+
+			 tmux:: display-popup -E -w 80% -h 80% 'tmux show-buffer -b passwd | less -R'
+			 tmux:: display-popup -E -w 80% -h 80% 'tmux show-buffer -b passwd | vim -'
+
+
+### Pop Up popup 
+
+	tmux:: display-popup				"popup con shell, para salir despues de :::exit tienes que usar Ctrl-C , usa el parametro 'display-popup -E' para evitar el Ctrl-C Final...<3"
+
+	tmux:: display-popup -E -w 80% -h 80% 'tmux show-buffer -b bufferName | less -R'
+
+	tmux:: display-popup -E -d "#{pane_current_path}" -w 80% -h 80% 'tmux show-buffer -b bufferName | less -R'
+
+	tmux:: display-popup -E -d "$burn" -w 80% -h 80% 'vim -c term'
 
 
