@@ -96,6 +96,17 @@ SESSION		└─$ tmux new-session -s "Bomb_maybe" -c $burn -n MangO					└─$ 
 
 			@ : swap-pane -s 8 -t 6 ; swap-pane -s 5 -t 29			"podemos ejecutar mas de un comando con ; ...<3 <3 <3"
 
+
+							Splits con orden predeterminado
+			@ m-1		"verticales"
+			@ m-2		"horizontal"
+			@ m-3		" 1 arriba el resto abajo"
+			@ m-4		" 1 a la izquierda el resto a la derecha"
+			@ m-5		" cuadrado simetrico "
+			@ m-6		" 1 abajo el resto arriba "
+			@ m-7		" 1 a la derecha el resto a la izquierda"
+		m-m m-
+
 *** DIVISIONES }}
 
 VENTANAS
