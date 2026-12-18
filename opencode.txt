@@ -2,6 +2,8 @@
 
 ## en tmux, solo en tmux funciona el Ctrl-m ....ojo
 
+		Shift + Tab			"  modo:  (Build / Plan)  "
+
 # navegacion en el output
 
 		Ctrl-j				"like Shift-Enter"
