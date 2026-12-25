@@ -38,6 +38,8 @@
 	u			"Undo"
 	r			"Redo"
 
+	g			"Linea de tiempo de la session...<3 <3 <3"
+
 
 
 ### no es necesario si estan en tmux...<3 <3 <3

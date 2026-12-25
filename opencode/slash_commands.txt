@@ -1,0 +1,21 @@
+Slash commands de opencode (se escriben con / en el prompt):
+
+  Comando         Alias                 Acción
+  ───────         ─────                 ─────
+  /new            /clear                Nueva sesión
+  /sessions       /resume, /continue    Listar/cambiar de sesión
+  /undo                                 Deshacer último mensaje
+  /redo                                 Rehacer mensaje
+  /compact        /summarize            Compactar/resumir sesión
+  /export                               Exportar conversación a Markdown
+  /share                                Compartir sesión (link público)
+  /unshare                              Dejar de compartir
+  /models                               Listar y cambiar modelo
+  /connect                              Agregar proveedor/API key
+  /init                                 Crear/actualizar AGENTS.md
+  /help                                 Mostrar ayuda
+  /editor                               Abrir editor externo
+  /exit           /quit, /q             Salir de opencode
+  /themes                               Listar y cambiar tema
+  /details                              Mostrar/ocultar detalles de tools
+  /thinking                             Mostrar/ocultar razonamiento del modelo

@@ -1,0 +1,54 @@
+
+					opencode:: ctrl-p							('comands')
+										
+											Ctrl-p / Ctrl-n  para subir y bajar en el menu, Ctrl-m funciona... <3 <3 <3   Ctrl-j no en el menu
+											Ctrl-c para back
+			
+Atajos de teclado para desplazarse en el panel de output de opencode (sin ratón):
+
+  Page Up / Ctrl+Alt+B   →  Subir una página
+  Page Down / Ctrl+Alt+F →  Bajar una página
+  Ctrl+Alt+Y             →  Subir una línea
+  Ctrl+Alt+E             →  Bajar una línea
+  Ctrl+Alt+U             →  Subir media página
+  Ctrl+Alt+D             →  Bajar media página
+  Ctrl+G / Home          →  Ir al inicio
+  Ctrl+Alt+G / End       →  Ir al final
+
+Copiar contenido del output:
+
+  Ctrl+X luego Y         →  Copiar mensaje/s al portapapeles
+  Ctrl+X luego X         →  Exportar conversación a Markdown
+  Ctrl+X luego C         →  Compactar sesión (resumir)
+
+Atajos del área de input (prompt):
+
+  Enter / Return / Ctrl+m					  →  Enviar mensaje (submit)
+  Alt+Enter / Ctrl+J / Shift+Enter  →  Nueva línea (sin enviar)
+
+  ← / Ctrl+B              →  Retroceder un carácter
+  → / Ctrl+F              →  Avanzar un carácter
+  Ctrl+A                  →  Ir al inicio de la línea
+  Ctrl+E                  →  Ir al final de la línea
+  Home                    →  Ir al inicio del buffer
+  End                     →  Ir al final del buffer
+
+  Alt+← / Ctrl+← / Alt+B  →  Retroceder una palabra
+  Alt+→ / Ctrl+→ / Alt+F  →  Avanzar una palabra
+
+  Ctrl+W                  →  Borrar palabra anterior
+  Alt+D                   →  Borrar palabra siguiente
+  Ctrl+K                  →  Borrar hasta el final de línea
+  Ctrl+U                  →  Borrar hasta el inicio de línea
+  Ctrl+D / Delete         →  Borrar carácter bajo el cursor
+  Ctrl+Shift+D            →  Borrar línea completa
+
+  ↑ / ↓                   →  Navegar historial de comandos
+
+  Ctrl+-                  →  Deshacer (undo) en el input
+  Ctrl+.                  →  Rehacer (redo) en el input
+
+Nota: La TUI captura el ratón por defecto. Para seleccionar
+texto con el ratón, desactiva el mouse en tui.json:
+  "mouse": false
+Luego podrás seleccionar texto con el cursor del terminal.
